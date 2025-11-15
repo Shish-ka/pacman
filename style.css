@@ -1,0 +1,12 @@
+table td{
+    height: 2vw;
+    width: 2vw;
+    font-size: 2vw;
+    font-weight: 900;
+    text-align: center;
+    align-items: center;
+}
+table{
+    border-spacing: 0px;
+    border: 1px solid black;
+}
